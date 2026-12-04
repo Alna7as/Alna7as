@@ -1,134 +1,103 @@
-```markdown
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Alna7as/Alna7as/main/assets/main/profile-pic.png.jpg" width="150" alt="Youssef Alnahas" />
-</p>
+# Hi 👋, I'm Youssef Alnahas
 
-<h1 align="center">Hi 👋, I'm Youssef Alnahas</h1>
+### Backend Developer | Laravel & ASP.NET Core
 
-<h3 align="center">Backend Developer | Laravel & ASP.NET Core</h3>
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=F76413&width=650&height=50&lines=Building+Scalable+Backend+Systems;Laravel+%7C+ASP.NET+Core;Clean+Code+%7C+System+Architecture;Turning+Ideas+Into+Real+Products)
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=F76413&center=true&vCenter=true&width=650&height=50&lines=Building+Scalable+Backend+Systems;Laravel+%7C+ASP.NET+Core;Clean+Code+%7C+System+Architecture;Turning+Ideas+Into+Real+Products" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/youssef5alnahas">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Alna7as">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/youssef5alnahas)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alna7as)
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Backend Developer passionate about designing and building reliable, scalable, and maintainable software systems.
+I'm a Backend Developer focused on designing and building reliable, maintainable software systems.
 
-I work with **PHP & Laravel** and **C# & ASP.NET Core**, focusing on backend architecture, database design, RESTful APIs, and business logic.
+I work with **PHP & Laravel** and **C# & ASP.NET Core**, with an interest in backend architecture, database design, RESTful APIs, and business logic.
 
 - 🔭 Building real-world applications and backend systems.
-- ⚙️ Working with Laravel and ASP.NET Core.
-- 🗄️ Interested in database architecture and performance optimization.
-- 🐳 Exploring containerization, Linux, and deployment workflows.
-- 🧠 Continuously learning software engineering principles and system design.
-- 🤝 Open to collaboration on meaningful software projects.
+- ⚙️ Developing with Laravel and ASP.NET Core.
+- 🗄️ Interested in database design and performance optimization.
+- 🐳 Working with Docker, Linux, and deployment workflows.
+- 🧠 Continuously improving my software engineering and system design skills.
+- 🤝 Open to collaborating on meaningful software projects.
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| **Sellona ERP** | ERP system covering POS, sales, accounting, inventory, and HR. | PHP, MySQL, JavaScript |
-| **2M LMS** | Learning management system with courses, quizzes, subscriptions, and student dashboards. | PHP, MySQL |
-| **EELU Quality Hub** | Academic quality management platform. | Next.js, TypeScript, PostgreSQL, Prisma |
-| **Multi-Threaded Chat System** | Multi-user chat application using sockets and multithreading. | C++, Qt, Networking |
+### Sellona ERP
+ERP system covering POS, sales, accounting, inventory, and HR.
+
+**Stack:** PHP · MySQL · JavaScript
+
+### 2M LMS
+Learning management system with courses, lessons, quizzes, subscriptions, and student dashboards.
+
+**Stack:** PHP · MySQL
+
+### EELU Quality Hub
+Academic quality management platform.
+
+**Stack:** Next.js · TypeScript · PostgreSQL · Prisma
+
+### Multi-Threaded Chat System
+Multi-user chat application built with sockets and multithreading.
+
+**Stack:** C++ · Qt · Networking
 
 ---
 
-## 🛠️ Languages and Tools
+## 🛠️ Tech Stack
 
-### Backend Development
+**Backend**
 
-<p align="left">
-  <a href="https://www.php.net/"><img src="https://skillicons.dev/icons?i=php" width="45" alt="PHP" /></a>
-  <a href="https://laravel.com/"><img src="https://skillicons.dev/icons?i=laravel" width="45" alt="Laravel" /></a>
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs" width="45" alt="C#" /></a>
-  <a href="https://dotnet.microsoft.com/"><img src="https://skillicons.dev/icons?i=dotnet" width="45" alt=".NET" /></a>
-  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="45" alt="Node.js" /></a>
-</p>
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
-### Databases
+**Databases**
 
-<p align="left">
-  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="45" alt="MySQL" /></a>
-  <a href="https://www.microsoft.com/en-us/sql-server"><img src="https://skillicons.dev/icons?i=mssql" width="45" alt="SQL Server" /></a>
-  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="45" alt="PostgreSQL" /></a>
-  <a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" width="45" alt="SQLite" /></a>
-  <a href="https://redis.io/"><img src="https://skillicons.dev/icons?i=redis" width="45" alt="Redis" /></a>
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-### Frontend Development
+**Frontend**
 
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="45" alt="JavaScript" /></a>
-  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="45" alt="React" /></a>
-  <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="45" alt="Tailwind CSS" /></a>
-  <a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" width="45" alt="Bootstrap" /></a>
-</p>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### Tools & Infrastructure
+**Tools & Infrastructure**
 
-<p align="left">
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="45" alt="Git" /></a>
-  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub" /></a>
-  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="45" alt="Docker" /></a>
-  <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="45" alt="Linux" /></a>
-  <a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" width="45" alt="Postman" /></a>
-  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="45" alt="VS Code" /></a>
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Alna7as&show_icons=true&theme=github_dark&hide_border=true&title_color=F76413&icon_color=F76413" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alna7as&layout=compact&theme=github_dark&hide_border=true&title_color=F76413" height="165" alt="Top Languages" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alna7as&show_icons=true&theme=github_dark&hide_border=true&title_color=F76413&icon_color=F76413)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alna7as&theme=dark&hide_border=true&ring=F76413&fire=F76413&currStreakLabel=F76413" width="75%" alt="GitHub Streak" />
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Alna7as&layout=compact&theme=github_dark&hide_border=true&title_color=F76413)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Alna7as&theme=dark&hide_border=true&ring=F76413&fire=F76413&currStreakLabel=F76413)
 
 ---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  I'm always interested in discussing software engineering, backend development, and new opportunities.
-</p>
+I'm always interested in discussing backend development, software engineering, and collaboration opportunities.
 
-<p align="center">
-  <a href="https://linkedin.com/in/youssef5alnahas">
-    <img src="https://img.shields.io/badge/LinkedIn-Youssef%20Alnahas-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Alna7as">
-    <img src="https://img.shields.io/badge/GitHub-Alna7as-181717?style=flat-square&logo=github" alt="GitHub" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Youssef_Alnahas-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/youssef5alnahas)
+[![GitHub](https://img.shields.io/badge/GitHub-Alna7as-181717?style=flat-square&logo=github)](https://github.com/Alna7as)
 
-<p align="center">
-  <i>"Great software is built with great engineering, not just great code."</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Alna7as&label=Profile%20Views&color=F76413&style=flat-square" alt="Profile Views" />
-</p>
-```
+![Profile Views](https://komarev.com/ghpvc/?username=Alna7as&label=Profile%20Views&color=F76413&style=flat-square)
